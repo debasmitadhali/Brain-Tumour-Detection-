@@ -1,0 +1,10 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+*.pyc
+# Keep large datasets and model weights out of Git unless you have a reason to publish them.
+data/
+*.h5
+*.keras
